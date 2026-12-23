@@ -24,7 +24,7 @@
   "devDependencies": {
     "esbuild": "^0.28.2",
     "sass": "^1.108.2",
-    "fflate": "^0.8.3"
+    "fflate": "^0.8.4"
   },
   "dependencies": {
     "sentinel-js": "0.0.4"
